@@ -21,9 +21,21 @@ https://raw.githubusercontent.com/Sharmilaait58/flutter-todolist-app/main/InShot
 Flutter, Dart
 
 ## 🚀 How to Run
-1. Clone the repo: git clone https://github.com/Sharmilaait58/flutter-todolist-app.git
-2. Install packages: flutter pub get
-3. Run: flutter run
+
+1. Clone the repo:
+```bash
+git clone https://github.com/Sharmilaait58/flutter-todolist-app.git
+```
+
+2. Install packages:
+```bash
+flutter pub get
+```
+
+3. Run:
+```bash
+flutter run
+```
 
 ## 👩‍💻 Author
 **Sharmila**  
